@@ -1,0 +1,230 @@
+[
+  {
+    "label": "PERSON_NAME",
+    "value": "Support Ticket",
+    "start": 4,
+    "end": 18
+  },
+  {
+    "label": "PERSON_NAME",
+    "value": "Rashi Patil",
+    "start": 40,
+    "end": 51
+  },
+  {
+    "label": "EMAIL",
+    "value": "rashhi.patil@gmail.com",
+    "start": 59,
+    "end": 81
+  },
+  {
+    "label": "PHONE",
+    "value": "+91 9876543210",
+    "start": 89,
+    "end": 103
+  },
+  {
+    "label": "COMPANY",
+    "value": "Acme Widgets Private Limited",
+    "start": 113,
+    "end": 141
+  },
+  {
+    "label": "PERSON_NAME",
+    "value": "Baker Street",
+    "start": 156,
+    "end": 168
+  },
+  {
+    "label": "PIN_CODE",
+    "value": " 411045",
+    "start": 176,
+    "end": 183
+  },
+  {
+    "label": "DATE_OF_BIRTH",
+    "value": "January 5, 1990",
+    "start": 219,
+    "end": 234
+  },
+  {
+    "label": "SSN",
+    "value": "123-45-6789",
+    "start": 240,
+    "end": 251
+  },
+  {
+    "label": "PERSON_NAME",
+    "value": "Credit Card",
+    "start": 252,
+    "end": 263
+  },
+  {
+    "label": "CREDIT_CARD",
+    "value": "4111 1111 1111 1111",
+    "start": 265,
+    "end": 284
+  },
+  {
+    "label": "IP_ADDRESS",
+    "value": "192.168.1.100",
+    "start": 296,
+    "end": 309
+  },
+  {
+    "label": "PERSON_NAME",
+    "value": "Rohan Dey",
+    "start": 317,
+    "end": 326
+  },
+  {
+    "label": "EMAIL",
+    "value": "rohan.dey@gmail.com",
+    "start": 328,
+    "end": 347
+  },
+  {
+    "label": "PERSON_NAME",
+    "value": "Support Ticket",
+    "start": 375,
+    "end": 389
+  },
+  {
+    "label": "PERSON_NAME",
+    "value": "Meera Krishnan",
+    "start": 411,
+    "end": 425
+  },
+  {
+    "label": "EMAIL",
+    "value": "meera.k1988@yahoo.com",
+    "start": 433,
+    "end": 454
+  },
+  {
+    "label": "PHONE",
+    "value": "+91 88991 22334",
+    "start": 462,
+    "end": 477
+  },
+  {
+    "label": "COMPANY",
+    "value": "Sunrise Textiles LLP",
+    "start": 487,
+    "end": 507
+  },
+  {
+    "label": "PERSON_NAME",
+    "value": "Lotus Apartments",
+    "start": 526,
+    "end": 542
+  },
+  {
+    "label": "PERSON_NAME",
+    "value": "Andheri West",
+    "start": 544,
+    "end": 556
+  },
+  {
+    "label": "PIN_CODE",
+    "value": " 400058",
+    "start": 566,
+    "end": 573
+  },
+  {
+    "label": "DATE_OF_BIRTH",
+    "value": "March 14, 1988",
+    "start": 589,
+    "end": 603
+  },
+  {
+    "label": "SSN",
+    "value": "987-65-4321",
+    "start": 609,
+    "end": 620
+  },
+  {
+    "label": "CREDIT_CARD",
+    "value": "5500 0000 0000 0004",
+    "start": 634,
+    "end": 653
+  },
+  {
+    "label": "IP_ADDRESS",
+    "value": "10.0.0.55",
+    "start": 665,
+    "end": 674
+  },
+  {
+    "label": "PERSON_NAME",
+    "value": "Priya Nair",
+    "start": 682,
+    "end": 692
+  },
+  {
+    "label": "EMAIL",
+    "value": "priya.nair@company.com",
+    "start": 694,
+    "end": 716
+  },
+  {
+    "label": "PERSON_NAME",
+    "value": "Support Ticket",
+    "start": 758,
+    "end": 772
+  },
+  {
+    "label": "PERSON_NAME",
+    "value": "David Chen",
+    "start": 794,
+    "end": 804
+  },
+  {
+    "label": "EMAIL",
+    "value": "d.chen88@outlook.com",
+    "start": 812,
+    "end": 832
+  },
+  {
+    "label": "PHONE",
+    "value": "(415) 555-0182",
+    "start": 840,
+    "end": 854
+  },
+  {
+    "label": "COMPANY",
+    "value": "BrightPath Logistics Inc",
+    "start": 864,
+    "end": 888
+  },
+  {
+    "label": "PERSON_NAME",
+    "value": "Market Street",
+    "start": 903,
+    "end": 916
+  },
+  {
+    "label": "PERSON_NAME",
+    "value": "San Francisco",
+    "start": 918,
+    "end": 931
+  },
+  {
+    "label": "SSN",
+    "value": "456-78-9012",
+    "start": 967,
+    "end": 978
+  },
+  {
+    "label": "CREDIT_CARD",
+    "value": "3782 822463 10005",
+    "start": 985,
+    "end": 1002
+  },
+  {
+    "label": "IP_ADDRESS",
+    "value": "2001:0db8:85a3:0000:0000:8a2e:0370:7334",
+    "start": 1014,
+    "end": 1053
+  }
+]

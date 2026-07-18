@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# Scratch / working files
+unpacked/
+*.tmp
+
+# Don't commit large or sensitive source input documents by default.
+# Keep only the redacted output in examples/.
+examples/*_ORIGINAL.docx
+examples/*_original.docx
